@@ -30,291 +30,307 @@
   ],
   "cards": [
     {
-      "id": "brasilia",
-      "name": "Brasília",
-      "subtitle": "Distrito Federal",
-      "stats": {
-        "population": 2817381,
-        "area_km2": 5760,
-        "elevation_m": 1172,
-        "founded": 1960
-      },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
-      "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
-      }
-    },
-    {
       "id": "sao_paulo",
       "name": "São Paulo",
-      "subtitle": "São Paulo",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
       "stats": {
         "population": 11451999,
-        "area_km2": 1521,
+        "area_km2": 1523,
         "elevation_m": 760,
         "founded": 1554
       },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "image": "media/sao_paulo.jpg",
       "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
+        "author": "Thomas Hobbs",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3ASao_Paulo_Skyline_in_Brazil.jpg"
+      }
+    },
+    {
+      "id": "curitiba",
+      "name": "Curitiba",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Curitiba",
+      "stats": {
+        "population": 1773718,
+        "area_km2": 430,
+        "elevation_m": 935,
+        "founded": 1693
+      },
+      "image": "media/curitiba.jpg",
+      "credit": {
+        "author": "mariordo59 from Santo Domingo, Dominican Republic",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3ACuritiba_Eixos_e_densidade_78_%2824160257688%29.jpg"
       }
     },
     {
       "id": "rio_de_janeiro",
       "name": "Rio de Janeiro",
-      "subtitle": "Rio de Janeiro",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rio_de_Janeiro",
       "stats": {
         "population": 6211223,
-        "area_km2": 1200,
-        "elevation_m": 2,
+        "area_km2": 1260,
+        "elevation_m": 31,
         "founded": 1565
       },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "image": "media/rio_de_janeiro.jpg",
       "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
+        "author": "Rafael Rabello de Barros",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3ACidade_Maravilhosa.jpg"
       }
     },
     {
       "id": "salvador",
       "name": "Salvador",
-      "subtitle": "Bahia",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Salvador,_Bahia",
       "stats": {
         "population": 2417678,
         "area_km2": 693,
         "elevation_m": 8,
         "founded": 1549
       },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "image": "media/salvador.jpg",
       "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
-      }
-    },
-    {
-      "id": "fortaleza",
-      "name": "Fortaleza",
-      "subtitle": "Ceará",
-      "stats": {
-        "population": 2428678,
-        "area_km2": 312,
-        "elevation_m": 21,
-        "founded": 1726
-      },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
-      "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
-      }
-    },
-    {
-      "id": "belo_horizonte",
-      "name": "Belo Horizonte",
-      "subtitle": "Minas Gerais",
-      "stats": {
-        "population": 2315560,
-        "area_km2": 331,
-        "elevation_m": 852,
-        "founded": 1897
-      },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
-      "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
-      }
-    },
-    {
-      "id": "manaus",
-      "name": "Manaus",
-      "subtitle": "Amazonas",
-      "stats": {
-        "population": 2063547,
-        "area_km2": 11401,
-        "elevation_m": 92,
-        "founded": 1669
-      },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
-      "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
-      }
-    },
-    {
-      "id": "curitiba",
-      "name": "Curitiba",
-      "subtitle": "Paraná",
-      "stats": {
-        "population": 1773718,
-        "area_km2": 435,
-        "elevation_m": 934,
-        "founded": 1693
-      },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
-      "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
-      }
-    },
-    {
-      "id": "recife",
-      "name": "Recife",
-      "subtitle": "Pernambuco",
-      "stats": {
-        "population": 1488920,
-        "area_km2": 218,
-        "elevation_m": 4,
-        "founded": 1537
-      },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
-      "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
-      }
-    },
-    {
-      "id": "porto_alegre",
-      "name": "Porto Alegre",
-      "subtitle": "Rio Grande do Sul",
-      "stats": {
-        "population": 1332570,
-        "area_km2": 496,
-        "elevation_m": 10,
-        "founded": 1772
-      },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
-      "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
-      }
-    },
-    {
-      "id": "belem",
-      "name": "Belém",
-      "subtitle": "Pará",
-      "stats": {
-        "population": 1303403,
-        "area_km2": 1059,
-        "elevation_m": 10,
-        "founded": 1616
-      },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
-      "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
-      }
-    },
-    {
-      "id": "goiania",
-      "name": "Goiânia",
-      "subtitle": "Goiás",
-      "stats": {
-        "population": 1437366,
-        "area_km2": 729,
-        "elevation_m": 749,
-        "founded": 1933
-      },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
-      "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
+        "author": "Unknown",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File%3ASalvadorDaBahiaPalacioRioBranco.jpg"
       }
     },
     {
       "id": "sao_luis",
       "name": "São Luís",
-      "subtitle": "Maranhão",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/S%C3%A3o_Lu%C3%ADs,_Maranh%C3%A3o",
       "stats": {
         "population": 1037775,
-        "area_km2": 583,
-        "elevation_m": 24,
+        "area_km2": 827,
+        "elevation_m": 4,
         "founded": 1612
       },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "image": "media/sao_luis.jpg",
       "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
+        "author": "Marcus Guimarães from Nova Friburgo, Brazil",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3ASaoLuis-Street2.jpg"
       }
     },
     {
-      "id": "maceio",
-      "name": "Maceió",
-      "subtitle": "Alagoas",
+      "id": "goiania",
+      "name": "Goiânia",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Goi%C3%A2nia",
       "stats": {
-        "population": 957916,
-        "area_km2": 503,
-        "elevation_m": 16,
-        "founded": 1815
+        "population": 1437366,
+        "area_km2": 789,
+        "elevation_m": 749,
+        "founded": 1933
       },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "image": "media/goiania.png",
       "credit": {
-        "author": "",
-        "license": "placeholder",
-        "license_url": "",
-        "source": "#"
+        "author": "Compilation by Heitor Carvalho Jorge",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3AGoi%C3%A2nia_Collage.png"
       }
     },
     {
       "id": "natal",
       "name": "Natal",
-      "subtitle": "Rio Grande do Norte",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Natal,_Rio_Grande_do_Norte",
       "stats": {
         "population": 751300,
         "area_km2": 167,
         "elevation_m": 30,
         "founded": 1599
       },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "image": "media/natal.jpg",
       "credit": {
-        "author": "",
-        "license": "placeholder",
+        "author": "Ney Douglas/MTur Destinos",
+        "license": "Attribution",
         "license_url": "",
-        "source": "#"
+        "source": "https://commons.wikimedia.org/wiki/File%3ANatal%2C_capital_do_Rio_Grande_do_Norte%2C_Brasil.jpg"
       }
     },
     {
-      "id": "florianopolis",
-      "name": "Florianópolis",
-      "subtitle": "Santa Catarina",
+      "id": "fortaleza",
+      "name": "Fortaleza",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Fortaleza",
       "stats": {
-        "population": 537211,
-        "area_km2": 675,
-        "elevation_m": 3,
-        "founded": 1673
+        "population": 2578483,
+        "area_km2": 314,
+        "elevation_m": 21,
+        "founded": 1726
       },
-      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "image": "media/fortaleza.jpg",
       "credit": {
-        "author": "",
-        "license": "placeholder",
+        "author": "Rafael Ramos e David Andrade",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File%3APraia_do_Mucuripe.jpg"
+      }
+    },
+    {
+      "id": "campo_grande",
+      "name": "Campo Grande",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Campo_Grande",
+      "stats": {
+        "population": 962883,
+        "area_km2": 8096,
+        "elevation_m": 592,
+        "founded": 1899
+      },
+      "image": "media/campo_grande.png",
+      "credit": {
+        "author": "Compilation by Heitor Carvalho Jorge",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3ACampo_Grande_Collage.png"
+      }
+    },
+    {
+      "id": "aracaju",
+      "name": "Aracaju",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aracaju",
+      "stats": {
+        "population": 632744,
+        "area_km2": 181,
+        "elevation_m": 4,
+        "founded": 1855
+      },
+      "image": "media/aracaju.jpg",
+      "credit": {
+        "author": "E-Sergipe",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3ACurva_da_Avenida_Beira_Mar_Aracaju.jpg"
+      }
+    },
+    {
+      "id": "recife",
+      "name": "Recife",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Recife",
+      "stats": {
+        "population": 1488920,
+        "area_km2": 218,
+        "elevation_m": 6,
+        "founded": 1537
+      },
+      "image": "media/recife.jpg",
+      "credit": {
+        "author": "Portal da Copa/ME",
+        "license": "CC BY 3.0 br",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File%3ARecife_-_In%C3%ADcio_da_Avenida_Boa_Viagem.jpg"
+      }
+    },
+    {
+      "id": "vitoria",
+      "name": "Vitória",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vit%C3%B3ria,_Esp%C3%ADrito_Santo",
+      "stats": {
+        "population": 343378,
+        "area_km2": 96,
+        "elevation_m": 4,
+        "founded": 1551
+      },
+      "image": "media/vitoria.jpg",
+      "credit": {
+        "author": "Rafael Deminicis",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3AVista_da_cidade_de_Vit%C3%B3ria_ES_a_partir_da_Pedra_dos_Dois_Olhos_1.jpg"
+      }
+    },
+    {
+      "id": "maceio",
+      "name": "Maceió",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Macei%C3%B3",
+      "stats": {
+        "population": 957916,
+        "area_km2": 503,
+        "elevation_m": 7,
+        "founded": 1815
+      },
+      "image": "media/maceio.jpg",
+      "credit": {
+        "author": "No machine-readable author provided. Danilobd~commonswiki assumed (based on copyright claims).",
+        "license": "Public domain",
         "license_url": "",
-        "source": "#"
+        "source": "https://commons.wikimedia.org/wiki/File%3APv2.jpg"
+      }
+    },
+    {
+      "id": "manaus",
+      "name": "Manaus",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Manaus",
+      "stats": {
+        "population": 2303732,
+        "area_km2": 11401,
+        "elevation_m": 92,
+        "founded": 1669
+      },
+      "image": "media/manaus.png",
+      "credit": {
+        "author": "See above. Compilation: Heitor Carvalho Jorge",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3ACollage_Manaus.png"
+      }
+    },
+    {
+      "id": "porto_alegre",
+      "name": "Porto Alegre",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Porto_Alegre",
+      "stats": {
+        "population": 1388794,
+        "area_km2": 496,
+        "elevation_m": 10,
+        "founded": 1772
+      },
+      "image": "media/porto_alegre.jpg",
+      "credit": {
+        "author": "TimBray",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3AAerial_view_of_the_point_of_Porto_Alegre_extending_into_Gua%C3%ADba_Lake.jpg"
+      }
+    },
+    {
+      "id": "belo_horizonte",
+      "name": "Belo Horizonte",
+      "subtitle": "",
+      "wikipedia": "https://en.wikipedia.org/wiki/Belo_Horizonte",
+      "stats": {
+        "population": 2315560,
+        "area_km2": 330,
+        "elevation_m": 760,
+        "founded": 1701
+      },
+      "image": "media/belo_horizonte.jpg",
+      "credit": {
+        "author": "copagov",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3ABelo_Horizonte%2C_Brasil_horizon_view.jpg"
       }
     }
   ]

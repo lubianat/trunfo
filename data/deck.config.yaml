@@ -1,0 +1,50 @@
+# =============================================================================
+# WIKIDATA DECK CONFIG  →  feeds scripts/prefill.py  →  writes data/cards.yaml
+# =============================================================================
+# prefill.py builds a SPARQL query from this file, runs it against Wikidata,
+# and writes data/cards.yaml. Then run scripts/hydrate.py as usual to pull the
+# images + license info and produce deck.json.
+#
+#   python scripts/prefill.py     # config  → data/cards.yaml
+#   python scripts/hydrate.py     # cards.yaml → deck.json + media/
+#
+# Every stat is queried with OPTIONAL, so an item missing one value is still
+# returned (that value is simply blank). See "limit" to cap the deck size.
+# =============================================================================
+
+deck:
+  title: "Brazilian Capitals"
+  subtitle: "Super Trunfo — Capitais do Brasil"
+  count: 16          # 16, 32, or 48 — prefill keeps at most this many items
+
+# Each stat maps to a Wikidata property (the "wdt:" direct value is used).
+# label / unit / format are copied straight into cards.yaml for the game.
+fields:
+  - key: population
+    label: "Population"
+    unit: ""
+    format: int
+    wikidata: P1082          # population
+  - key: area_km2
+    label: "Area"
+    unit: " km²"
+    format: int
+    wikidata: P2046          # area (km², as stored)
+  - key: elevation_m
+    label: "Elevation"
+    unit: " m"
+    format: int
+    wikidata: P2044          # elevation above sea level
+  - key: founded
+    label: "Founded"
+    unit: ""
+    format: year             # special: take the year out of a date value
+    wikidata: P571           # inception
+
+# Triples that select which items become cards. Bound to ?item. Use full
+# wdt:/wd: prefixes (the standard Wikidata ones are predefined by the endpoint).
+filter: >
+  ?item wdt:P31 wd:Q3184121 .
+  ?item wdt:P1376 ?any .
+  ?any wdt:P31 wd:Q485258 .
+  ?item wdt:P17 wd:Q155 .

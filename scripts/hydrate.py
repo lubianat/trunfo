@@ -23,7 +23,7 @@ import re
 import sys
 import time
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 try:
     import requests
@@ -37,9 +37,18 @@ MEDIA = ROOT / "media"
 OUT = ROOT / "deck.json"
 
 API = "https://commons.wikimedia.org/w/api.php"
-# Commons policy: identify yourself. Edit to your repo/contact.
-UA = "TopTrumpsTemplate/1.0 (https://github.com/yourname/toptrumps; you@example.com)"
-THUMB_WIDTH = 800          # px width of the downloaded image
+# Wikimedia REQUIRES a descriptive User-Agent or it returns 403 (policy enforced
+# since Aug 2025). Format: "app/version (contact)". Put a real URL or email with
+# NO spaces inside the parens. Edit this to your own repo/contact before running.
+UA = "TopTrumpsTemplate/1.0 (https://github.com/yourname/toptrumps)"
+# Sent on every request. The image host (upload.wikimedia.org) is stricter than
+# the API and also wants a Referer + Accept, or it 403s even with a good UA.
+HEADERS = {
+    "User-Agent": UA,
+    "Accept": "*/*",
+    "Referer": "https://commons.wikimedia.org/",
+}
+THUMB_WIDTH = 800  # px width of the downloaded image
 VALID_COUNTS = {16, 32, 48}
 TAG_RE = re.compile(r"<[^>]+>")
 
@@ -98,9 +107,9 @@ def _imageinfo(title: str) -> dict:
         "iiprop": "url|extmetadata|mime",
         "iiurlwidth": THUMB_WIDTH,
         "iiextmetadatafilter": "Artist|LicenseShortName|LicenseUrl|"
-                               "Credit|AttributionRequired|Copyrighted",
+        "Credit|AttributionRequired|Copyrighted",
     }
-    r = requests.get(API, params=params, headers={"User-Agent": UA}, timeout=30)
+    r = requests.get(API, params=params, headers=HEADERS, timeout=30)
     r.raise_for_status()
     pages = r.json().get("query", {}).get("pages", {})
     page = next(iter(pages.values()), {})
@@ -114,17 +123,37 @@ def _imageinfo(title: str) -> dict:
 def _search_file(query: str) -> str:
     """Find the best-matching File: title in the Commons File namespace."""
     params = {
-        "action": "query", "format": "json", "list": "search",
-        "srsearch": query, "srnamespace": 6, "srlimit": 1,
+        "action": "query",
+        "format": "json",
+        "list": "search",
+        "srsearch": query,
+        "srnamespace": 6,
+        "srlimit": 1,
     }
-    r = requests.get(API, params=params, headers={"User-Agent": UA}, timeout=30)
+    r = requests.get(API, params=params, headers=HEADERS, timeout=30)
     r.raise_for_status()
     hits = r.json().get("query", {}).get("search", [])
     return hits[0]["title"] if hits else ""
 
 
-def query_commons(filename: str) -> dict:
+def to_filename(image: str) -> str:
+    """Reduce any of these to a bare Commons filename:
+    - https://commons.wikimedia.org/wiki/Special:FilePath/Foo%20Bar.jpg  (prefill/P18)
+    - File:Foo Bar.jpg
+    - Foo Bar.jpg
+    """
+    s = image.strip()
+    if "Special:FilePath/" in s:
+        s = s.split("Special:FilePath/", 1)[1]
+        s = unquote(s.split("?", 1)[0])  # drop any ?width= query, decode %20 etc.
+    if s.startswith("File:"):
+        s = s[len("File:") :]
+    return s
+
+
+def query_commons(image: str) -> dict:
     """Look up an image by exact File: title; fall back to Commons search."""
+    filename = to_filename(image)
     info = _imageinfo(f"File:{filename}")
     if info:
         return info
@@ -138,58 +167,79 @@ def query_commons(filename: str) -> dict:
 
 
 def download(url: str, dest: Path) -> None:
-    r = requests.get(url, headers={"User-Agent": UA}, timeout=60, stream=True)
+    r = requests.get(url, headers=HEADERS, timeout=60, stream=True)
+    if r.status_code == 403:
+        fail(
+            "Wikimedia returned 403 (Forbidden) for the image download.\n"
+            "  This almost always means the User-Agent is rejected. Edit the UA\n"
+            "  constant near the top of this script to your own repo URL or email\n"
+            "  (no spaces inside the parentheses), then re-run."
+        )
     r.raise_for_status()
     dest.write_bytes(r.content)
 
 
 def ext_for(mime: str, fallback: str) -> str:
     return {
-        "image/jpeg": ".jpg", "image/png": ".png",
-        "image/gif": ".gif", "image/webp": ".webp", "image/svg+xml": ".svg",
+        "image/jpeg": ".jpg",
+        "image/png": ".png",
+        "image/gif": ".gif",
+        "image/webp": ".webp",
+        "image/svg+xml": ".svg",
     }.get(mime, fallback)
 
 
 def main() -> None:
     spec = load_deck()
     MEDIA.mkdir(exist_ok=True)
-    print(f"Hydrating '{spec['deck']['title']}' "
-          f"({spec['deck']['count']} cards)...\n")
+    print(
+        f"Hydrating '{spec['deck']['title']}' " f"({spec['deck']['count']} cards)...\n"
+    )
 
     out_cards = []
     for i, card in enumerate(spec["cards"], 1):
-        fn = card["image"]
+        fn = to_filename(card["image"])
         print(f"[{i:>2}/{len(spec['cards'])}] {card['name']:<22} ", end="", flush=True)
-        info = query_commons(fn)
+        info = query_commons(card["image"])
         if not info:
-            fail(f"\nCommons has no file named 'File:{fn}'. "
-                 f"Check the exact name on commons.wikimedia.org.")
+            fail(
+                f"\nCommons has no file named 'File:{fn}'. "
+                f"Check the exact name on commons.wikimedia.org."
+            )
 
         meta = info.get("extmetadata", {})
         author = strip_html(meta.get("Artist", {}).get("value", "")) or "Unknown"
-        license_name = strip_html(meta.get("LicenseShortName", {}).get("value", "")) \
+        license_name = (
+            strip_html(meta.get("LicenseShortName", {}).get("value", ""))
             or "See source"
+        )
         license_url = strip_html(meta.get("LicenseUrl", {}).get("value", ""))
 
         thumb = info.get("thumburl") or info.get("url")
-        local = MEDIA / f"{card['id']}{ext_for(info.get('mime',''), Path(fn).suffix or '.jpg')}"
+        local = (
+            MEDIA
+            / f"{card['id']}{ext_for(info.get('mime',''), Path(fn).suffix or '.jpg')}"
+        )
         download(thumb, local)
 
         resolved = info.get("_title", f"File:{fn}")  # actual Commons title
-        out_cards.append({
-            "id": card["id"],
-            "name": card["name"],
-            "subtitle": card.get("subtitle", ""),
-            "stats": card["stats"],
-            "image": f"media/{local.name}",
-            "credit": {
-                "author": author,
-                "license": license_name,
-                "license_url": license_url,
-                "source": "https://commons.wikimedia.org/wiki/"
-                          + quote(resolved.replace(" ", "_")),
-            },
-        })
+        out_cards.append(
+            {
+                "id": card["id"],
+                "name": card["name"],
+                "subtitle": card.get("subtitle", ""),
+                "wikipedia": card.get("wikipedia", ""),
+                "stats": card["stats"],
+                "image": f"media/{local.name}",
+                "credit": {
+                    "author": author,
+                    "license": license_name,
+                    "license_url": license_url,
+                    "source": "https://commons.wikimedia.org/wiki/"
+                    + quote(resolved.replace(" ", "_")),
+                },
+            }
+        )
         print(f"OK  ({license_name})")
         time.sleep(0.3)  # be polite to the API
 

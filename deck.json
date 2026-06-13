@@ -1,0 +1,321 @@
+{
+  "title": "Brazilian Capitals",
+  "subtitle": "Super Trunfo — Capitais do Brasil",
+  "count": 16,
+  "fields": [
+    {
+      "key": "population",
+      "label": "Population",
+      "unit": "",
+      "format": "int"
+    },
+    {
+      "key": "area_km2",
+      "label": "Area",
+      "unit": " km²",
+      "format": "int"
+    },
+    {
+      "key": "elevation_m",
+      "label": "Elevation",
+      "unit": " m",
+      "format": "int"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "unit": "",
+      "format": "int"
+    }
+  ],
+  "cards": [
+    {
+      "id": "brasilia",
+      "name": "Brasília",
+      "subtitle": "Distrito Federal",
+      "stats": {
+        "population": 2817381,
+        "area_km2": 5760,
+        "elevation_m": 1172,
+        "founded": 1960
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "sao_paulo",
+      "name": "São Paulo",
+      "subtitle": "São Paulo",
+      "stats": {
+        "population": 11451999,
+        "area_km2": 1521,
+        "elevation_m": 760,
+        "founded": 1554
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "rio_de_janeiro",
+      "name": "Rio de Janeiro",
+      "subtitle": "Rio de Janeiro",
+      "stats": {
+        "population": 6211223,
+        "area_km2": 1200,
+        "elevation_m": 2,
+        "founded": 1565
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "salvador",
+      "name": "Salvador",
+      "subtitle": "Bahia",
+      "stats": {
+        "population": 2417678,
+        "area_km2": 693,
+        "elevation_m": 8,
+        "founded": 1549
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "fortaleza",
+      "name": "Fortaleza",
+      "subtitle": "Ceará",
+      "stats": {
+        "population": 2428678,
+        "area_km2": 312,
+        "elevation_m": 21,
+        "founded": 1726
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "belo_horizonte",
+      "name": "Belo Horizonte",
+      "subtitle": "Minas Gerais",
+      "stats": {
+        "population": 2315560,
+        "area_km2": 331,
+        "elevation_m": 852,
+        "founded": 1897
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "manaus",
+      "name": "Manaus",
+      "subtitle": "Amazonas",
+      "stats": {
+        "population": 2063547,
+        "area_km2": 11401,
+        "elevation_m": 92,
+        "founded": 1669
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "curitiba",
+      "name": "Curitiba",
+      "subtitle": "Paraná",
+      "stats": {
+        "population": 1773718,
+        "area_km2": 435,
+        "elevation_m": 934,
+        "founded": 1693
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "recife",
+      "name": "Recife",
+      "subtitle": "Pernambuco",
+      "stats": {
+        "population": 1488920,
+        "area_km2": 218,
+        "elevation_m": 4,
+        "founded": 1537
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "porto_alegre",
+      "name": "Porto Alegre",
+      "subtitle": "Rio Grande do Sul",
+      "stats": {
+        "population": 1332570,
+        "area_km2": 496,
+        "elevation_m": 10,
+        "founded": 1772
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "belem",
+      "name": "Belém",
+      "subtitle": "Pará",
+      "stats": {
+        "population": 1303403,
+        "area_km2": 1059,
+        "elevation_m": 10,
+        "founded": 1616
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "goiania",
+      "name": "Goiânia",
+      "subtitle": "Goiás",
+      "stats": {
+        "population": 1437366,
+        "area_km2": 729,
+        "elevation_m": 749,
+        "founded": 1933
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "sao_luis",
+      "name": "São Luís",
+      "subtitle": "Maranhão",
+      "stats": {
+        "population": 1037775,
+        "area_km2": 583,
+        "elevation_m": 24,
+        "founded": 1612
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "maceio",
+      "name": "Maceió",
+      "subtitle": "Alagoas",
+      "stats": {
+        "population": 957916,
+        "area_km2": 503,
+        "elevation_m": 16,
+        "founded": 1815
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "natal",
+      "name": "Natal",
+      "subtitle": "Rio Grande do Norte",
+      "stats": {
+        "population": 751300,
+        "area_km2": 167,
+        "elevation_m": 30,
+        "founded": 1599
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    },
+    {
+      "id": "florianopolis",
+      "name": "Florianópolis",
+      "subtitle": "Santa Catarina",
+      "stats": {
+        "population": 537211,
+        "area_km2": 675,
+        "elevation_m": 3,
+        "founded": 1673
+      },
+      "image": "data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22200%22><rect width=%22300%22 height=%22200%22 fill=%22%230b3024%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23caa75a%22 font-size=%2216%22 text-anchor=%22middle%22 font-family=%22sans-serif%22>run hydrate.py</text></svg>",
+      "credit": {
+        "author": "",
+        "license": "placeholder",
+        "license_url": "",
+        "source": "#"
+      }
+    }
+  ]
+}

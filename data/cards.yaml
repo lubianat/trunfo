@@ -1,0 +1,138 @@
+# =============================================================================
+# TOP TRUMPS / SUPER TRUNFO — CARD DECK DEFINITION
+# =============================================================================
+# Edit this file to make your own deck, then run:  python scripts/hydrate.py
+#
+# RULES:
+#   - "count" must be exactly 16, 32, or 48 and match the number of cards.
+#   - Every card must define every field listed under "fields".
+#   - "image" is a Wikimedia Commons file name WITHOUT the "File:" prefix.
+#   - Higher field value always beats lower (the game compares numerically).
+#     If "lower is better" for a stat (e.g. rank), invert it or phrase the
+#     field so bigger = stronger.
+# =============================================================================
+
+deck:
+  title: "Brazilian Capitals"
+  subtitle: "Super Trunfo — Capitais do Brasil"
+  count: 16
+
+# Field definitions: the stats compared during play.
+# key:    machine name used in each card
+# label:  shown on the card
+# unit:   appended after the value (optional)
+# format: "int" | "float1" | "raw"  (controls display rounding)
+fields:
+  - key: population
+    label: "Population"
+    unit: ""
+    format: int
+  - key: area_km2
+    label: "Area"
+    unit: " km²"
+    format: int
+  - key: elevation_m
+    label: "Elevation"
+    unit: " m"
+    format: int
+  - key: founded
+    label: "Founded"
+    unit: ""
+    format: int
+
+cards:
+  - id: brasilia
+    name: "Brasília"
+    subtitle: "Distrito Federal"
+    image: "Catedral Metropolitana de Brasília 02.jpg"
+    stats: { population: 2817381, area_km2: 5760, elevation_m: 1172, founded: 1960 }
+
+  - id: sao_paulo
+    name: "São Paulo"
+    subtitle: "São Paulo"
+    image: "Sao Paulo Centro.jpg"
+    stats: { population: 11451999, area_km2: 1521, elevation_m: 760, founded: 1554 }
+
+  - id: rio_de_janeiro
+    name: "Rio de Janeiro"
+    subtitle: "Rio de Janeiro"
+    image: "Rio de Janeiro asv2024-09 various img20.jpg"
+    stats: { population: 6211223, area_km2: 1200, elevation_m: 2, founded: 1565 }
+
+  - id: salvador
+    name: "Salvador"
+    subtitle: "Bahia"
+    image: "Pelourinho 2018.jpg"
+    stats: { population: 2417678, area_km2: 693, elevation_m: 8, founded: 1549 }
+
+  - id: fortaleza
+    name: "Fortaleza"
+    subtitle: "Ceará"
+    image: "Fortaleza Skyline.jpg"
+    stats: { population: 2428678, area_km2: 312, elevation_m: 21, founded: 1726 }
+
+  - id: belo_horizonte
+    name: "Belo Horizonte"
+    subtitle: "Minas Gerais"
+    image: "Belo Horizonte - Praça da Liberdade.jpg"
+    stats: { population: 2315560, area_km2: 331, elevation_m: 852, founded: 1897 }
+
+  - id: manaus
+    name: "Manaus"
+    subtitle: "Amazonas"
+    image: "Teatro Amazonas - Manaus.jpg"
+    stats: { population: 2063547, area_km2: 11401, elevation_m: 92, founded: 1669 }
+
+  - id: curitiba
+    name: "Curitiba"
+    subtitle: "Paraná"
+    image: "Jardim Botânico de Curitiba 02.jpg"
+    stats: { population: 1773718, area_km2: 435, elevation_m: 934, founded: 1693 }
+
+  - id: recife
+    name: "Recife"
+    subtitle: "Pernambuco"
+    image: "Recife Antigo.jpg"
+    stats: { population: 1488920, area_km2: 218, elevation_m: 4, founded: 1537 }
+
+  - id: porto_alegre
+    name: "Porto Alegre"
+    subtitle: "Rio Grande do Sul"
+    image: "Porto Alegre Centro.jpg"
+    stats: { population: 1332570, area_km2: 496, elevation_m: 10, founded: 1772 }
+
+  - id: belem
+    name: "Belém"
+    subtitle: "Pará"
+    image: "Ver-o-Peso Belém.jpg"
+    stats: { population: 1303403, area_km2: 1059, elevation_m: 10, founded: 1616 }
+
+  - id: goiania
+    name: "Goiânia"
+    subtitle: "Goiás"
+    image: "Goiânia.jpg"
+    stats: { population: 1437366, area_km2: 729, elevation_m: 749, founded: 1933 }
+
+  - id: sao_luis
+    name: "São Luís"
+    subtitle: "Maranhão"
+    image: "Centro Histórico de São Luís.jpg"
+    stats: { population: 1037775, area_km2: 583, elevation_m: 24, founded: 1612 }
+
+  - id: maceio
+    name: "Maceió"
+    subtitle: "Alagoas"
+    image: "Maceió Pajuçara.jpg"
+    stats: { population: 957916, area_km2: 503, elevation_m: 16, founded: 1815 }
+
+  - id: natal
+    name: "Natal"
+    subtitle: "Rio Grande do Norte"
+    image: "Natal RN.jpg"
+    stats: { population: 751300, area_km2: 167, elevation_m: 30, founded: 1599 }
+
+  - id: florianopolis
+    name: "Florianópolis"
+    subtitle: "Santa Catarina"
+    image: "Florianópolis Ponte Hercílio Luz.jpg"
+    stats: { population: 537211, area_km2: 675, elevation_m: 3, founded: 1673 }
